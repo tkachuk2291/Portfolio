@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal link-in-bio page of Anton Tkachuk, Python backend developer: contacts, CV, live demos of my Telegram bots and Mini Apps, experience and stack. One static page, English and Ukrainian.
+Personal page of Anton Tkachuk, product-minded Python backend engineer: about, impact in numbers, experience, live products with links to try them, how I work, contacts and résumé.
 
 **Live:** https://server.tail637fbe.ts.net:8443/me/
 
@@ -14,10 +14,11 @@ Nginx serves `site/` on `127.0.0.1:8098`; Tailscale Funnel exposes it at `/me`.
 
 ## Edit
 
-Two views share one data file:
+Everything is in `site/index.html`:
 
-- `site/data.js`: `CONTACT` (Telegram, email, GitHub, LinkedIn, CV link), `P` (projects: bot username, repo, badges, tags, description) and `J` (work experience).
-- `site/index.html`: the modern page; its texts are in `T` (`en` and `uk`).
-- `site/book.html`: the same story as an old tome with turning pages (`/me/book.html`); its texts are in `B`, spell names in `SPELL`.
+- `C`: Telegram, email, GitHub, LinkedIn, résumé link.
+- `EXP`: work experience.
+- `PROD`: products (bot username, repo, site, description, how it's built, chips).
+- About, Impact and How I work are plain HTML in the page.
 
-Changes go live on reload (the folder is mounted read-only into the container).
+Changes go live on reload (the folder is mounted read-only into the container). Light and dark themes follow the system setting.
