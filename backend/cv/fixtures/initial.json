@@ -1,0 +1,289 @@
+[
+ {
+  "model": "cv.profile",
+  "pk": 1,
+  "fields": {
+   "name": "Anton Tkachuk",
+   "role": "Python Backend Engineer",
+   "tagline": "I build and run backend products end to end — from the first endpoint to production metrics.",
+   "status": "Open to product teams · Remote",
+   "about": "I'm a Python backend engineer with **2.5+ years of commercial Django / DRF**. Right now I keep a 13-module production healthcare system moving: **189 tickets in 12 months**, including the backend of a whole new module.\n\nWhat I care about is **ownership**. Outside the day job I take ideas all the way to users myself: design the API, write the code, deploy it, watch the logs and usage, and iterate. That's how **10+ live products** came to life: Telegram bots and Mini Apps with real users, access control, quotas and monitoring — all running on infrastructure I set up.\n\nI'm **AI-native**: Claude Code is part of my daily workflow, and my products run LLM and speech pipelines in production — both cloud models and local ones that load on demand to keep costs down.\n\nI'm looking for a **product team** where engineers own outcomes, move fast and see the impact of their work in the numbers.",
+   "photo": "avatar.jpg",
+   "telegram": "https://t.me/ant2291",
+   "email": "anton.tkachuk.dev@gmail.com",
+   "github": "https://github.com/tkachuk2291",
+   "linkedin": "https://www.linkedin.com/in/anton-tkachuk2291/",
+   "resume_url": "https://drive.google.com/file/d/1jzHy2QPYyS3Rav5vRGxVNgBufqw9f3xk/view",
+   "contact_title": "Let's build something people use.",
+   "contact_text": "I reply fast on Telegram. Tell me about the product and the team — happy to jump on a call this week.",
+   "updated_at": "2026-12-16T20:00:00Z"
+  }
+ },
+ {
+  "model": "cv.metric",
+  "fields": {
+   "profile": 1,
+   "order": 1,
+   "value": "189",
+   "highlight": false,
+   "label": "Jira tickets resolved in 12 months, 30+ per month lately"
+  }
+ },
+ {
+  "model": "cv.metric",
+  "fields": {
+   "profile": 1,
+   "order": 2,
+   "value": "20–30%",
+   "highlight": true,
+   "label": "faster on measured APIs after PostgreSQL / Redis fixes"
+  }
+ },
+ {
+  "model": "cv.metric",
+  "fields": {
+   "profile": 1,
+   "order": 3,
+   "value": "−30%",
+   "highlight": true,
+   "label": "lost data after auto-shutdown on critical failures"
+  }
+ },
+ {
+  "model": "cv.metric",
+  "fields": {
+   "profile": 1,
+   "order": 4,
+   "value": "13",
+   "highlight": false,
+   "label": "modules of a production Django / DRF system I ship into"
+  }
+ },
+ {
+  "model": "cv.metric",
+  "fields": {
+   "profile": 1,
+   "order": 5,
+   "value": "10+",
+   "highlight": true,
+   "label": "products I built, deployed and run solo"
+  }
+ },
+ {
+  "model": "cv.metric",
+  "fields": {
+   "profile": 1,
+   "order": 6,
+   "value": "~5×",
+   "highlight": false,
+   "label": "less idle RAM for an AI service by loading models on demand"
+  }
+ },
+ {
+  "model": "cv.experience",
+  "fields": {
+   "profile": 1,
+   "order": 1,
+   "period": "Oct 2025 — Now",
+   "role": "Backend Developer",
+   "company": "DP «INFOTECH»",
+   "summary": "Healthcare information system · Django / DRF",
+   "highlights": "**189 tickets in 12 months** across 13 modules of a production system (85% backend, rest React)\nBuilt the backend of the **day-hospital module**: treatment plans, permission registry, print flow, referrals and appointments\nFixed PostgreSQL / Redis bottlenecks and optimised APIs: **20–30% faster** on measured tasks\nCelery background jobs, Django i18n, tests and docs that cut onboarding time",
+   "tech": "Python, Django, DRF, PostgreSQL, Redis, Celery, React"
+  }
+ },
+ {
+  "model": "cv.experience",
+  "fields": {
+   "profile": 1,
+   "order": 2,
+   "period": "Feb — Aug 2025",
+   "role": "Python / Full Stack Developer",
+   "company": "IP Net",
+   "summary": "Commercial web platform · Django + Vue",
+   "highlights": "Built a commercial platform with admin panel: Django + DRF backend, Vue / Nuxt frontend\nMoved SMS sending to async Celery + Redis tasks: **~20% faster** system\nREST API for the Nuxt frontend; closed security issues in production",
+   "tech": "Django, DRF, Celery, Redis, Vue, Nuxt"
+  }
+ },
+ {
+  "model": "cv.experience",
+  "fields": {
+   "profile": 1,
+   "order": 3,
+   "period": "Feb 2024 — Feb 2025",
+   "role": "Python Developer",
+   "company": "CHM software Ltd.",
+   "summary": "Data processing · startup",
+   "highlights": "Centralised logging and error monitoring: **~20% faster** incident resolution\nAuto-shutdown on critical failures: **~30% less** lost data\nOptimised data pipelines; React UI that helped validate the startup idea",
+   "tech": "Python, Logging, Monitoring, React"
+  }
+ },
+ {
+  "model": "cv.product",
+  "fields": {
+   "profile": 1,
+   "order": 1,
+   "emoji": "🎙",
+   "name": "TranscribeBot",
+   "bot_username": "undecode_voice_bot",
+   "repo": "TranscribeBot",
+   "site": "",
+   "is_live": true,
+   "description": "Turns voice messages, calls and videos into a structured Word doc: speakers, summary, decisions, tasks.",
+   "how_built": "Local speech recognition (Whisper + GigaAM) on CPU, Claude for correction and analysis. Model loads on demand: idle RAM 1 GB → 210 MB.",
+   "tech": "faster-whisper, Claude, aiogram 3, Mini App, Docker"
+  }
+ },
+ {
+  "model": "cv.product",
+  "fields": {
+   "profile": 1,
+   "order": 2,
+   "emoji": "🛒",
+   "name": "PriceBot",
+   "bot_username": "products_ukr_bot",
+   "repo": "PriceBot",
+   "site": "",
+   "is_live": true,
+   "description": "Price comparison for Ukrainian groceries: one search across 10+ chains, sorted by price per kg / l.",
+   "how_built": "Parallel async search across chain APIs, promo sync, Mini App with an API signed by Telegram initData (HMAC).",
+   "tech": "asyncio, aiohttp, Mini App, HMAC"
+  }
+ },
+ {
+  "model": "cv.product",
+  "fields": {
+   "profile": 1,
+   "order": 3,
+   "emoji": "🍝",
+   "name": "CalCalculator",
+   "bot_username": "calculate_food_bot",
+   "repo": "CalCalculator",
+   "site": "",
+   "is_live": true,
+   "description": "Calories and macros from a photo of your plate — per component, with grams.",
+   "how_built": "Local vision LLM (Qwen3-VL via llama.cpp), learns from user corrections, accuracy evaluated on Nutrition5k.",
+   "tech": "Qwen3-VL, llama.cpp, Eval, aiogram 3"
+  }
+ },
+ {
+  "model": "cv.product",
+  "fields": {
+   "profile": 1,
+   "order": 4,
+   "emoji": "🔗",
+   "name": "LinkBot",
+   "bot_username": "link_parcer_bot",
+   "repo": "LinkBot",
+   "site": "",
+   "is_live": true,
+   "description": "Send an Instagram / TikTok / YouTube link — get the video back with a short AI summary. Works in channels too.",
+   "how_built": "yt-dlp + ffmpeg pipeline, Gemini with Claude fallback, retry queue and catch-up after network outages.",
+   "tech": "yt-dlp, ffmpeg, Gemini, Claude"
+  }
+ },
+ {
+  "model": "cv.product",
+  "fields": {
+   "profile": 1,
+   "order": 5,
+   "emoji": "📦",
+   "name": "ProductSklad",
+   "bot_username": "product_sklad_bot",
+   "repo": "ProductSklad",
+   "site": "",
+   "is_live": true,
+   "description": "Shared warehouse stock with expiry dates and alerts — for small shops and teams.",
+   "how_built": "Barcode decoding from photos, local OCR reads production and expiry dates from the package, async SQLAlchemy.",
+   "tech": "SQLAlchemy, RapidOCR, Barcodes"
+  }
+ },
+ {
+  "model": "cv.product",
+  "fields": {
+   "profile": 1,
+   "order": 6,
+   "emoji": "🎓",
+   "name": "Auxilium",
+   "bot_username": "Auxilium_Helpers_bot",
+   "repo": "AuxiliumBot",
+   "site": "https://server.tail637fbe.ts.net:8443/auxilium/",
+   "is_live": true,
+   "description": "Website + Telegram Mini App for a student community: author catalogue with search, packages, partners.",
+   "how_built": "One codebase for web and Mini App, in-page admin editing with one-time bot login, visit analytics.",
+   "tech": "Mini App, Web, Analytics"
+  }
+ },
+ {
+  "model": "cv.product",
+  "fields": {
+   "profile": 1,
+   "order": 7,
+   "emoji": "🧩",
+   "name": "This portfolio",
+   "bot_username": "",
+   "repo": "Portfolio",
+   "site": "https://server.tail637fbe.ts.net:8443/me/api/docs/",
+   "is_live": true,
+   "description": "The page you're reading: content lives in a Django admin and reaches this React page through a read-only DRF API.",
+   "how_built": "Django + DRF with nested serializers and OpenAPI docs (drf-spectacular), API tests, React + Vite frontend, gunicorn and Nginx in Docker Compose.",
+   "tech": "Django, DRF, React, Vite, Docker"
+  }
+ },
+ {
+  "model": "cv.product",
+  "fields": {
+   "profile": 1,
+   "order": 8,
+   "emoji": "🛰",
+   "name": "AdminBot",
+   "bot_username": "",
+   "repo": "",
+   "site": "",
+   "is_live": false,
+   "description": "Control center for all my products: health monitoring, crash alerts, access approvals, demo quotas per bot.",
+   "how_built": "One Telegram channel + Mini App over Docker and systemd services; voice or text → task for Claude Code.",
+   "tech": "Docker, systemd, Mini App, Claude Code"
+  }
+ },
+ {
+  "model": "cv.principle",
+  "fields": {
+   "profile": 1,
+   "order": 1,
+   "icon": "🎯",
+   "title": "Own the outcome",
+   "text": "I take a feature from idea to production and stay with it after release: logs, alerts, user feedback, fixes."
+  }
+ },
+ {
+  "model": "cv.principle",
+  "fields": {
+   "profile": 1,
+   "order": 2,
+   "icon": "⚡",
+   "title": "Ship fast, measure",
+   "text": "Small, frequent releases. I add usage analytics and limits from day one so decisions are based on data, not guesses."
+  }
+ },
+ {
+  "model": "cv.principle",
+  "fields": {
+   "profile": 1,
+   "order": 3,
+   "icon": "🤖",
+   "title": "AI-native by default",
+   "text": "Claude Code daily; LLM, vision and speech models inside real products — with an eye on latency and cost."
+  }
+ },
+ {
+  "model": "cv.principle",
+  "fields": {
+   "profile": 1,
+   "order": 4,
+   "icon": "🧱",
+   "title": "Boring, reliable backend",
+   "text": "Clean Django / DRF, PostgreSQL done right, Celery for the slow parts, tests and docs so the next person moves faster."
+  }
+ }
+]

@@ -1,10 +1,32 @@
 services:
+  api:
+    build: ./backend
+    container_name: portfolio-api
+    restart: unless-stopped
+    environment:
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:?set DJANGO_SECRET_KEY}
+      DJANGO_ALLOWED_HOSTS: ${PUBLIC_HOST:-localhost},localhost,127.0.0.1,api
+      DJANGO_CSRF_TRUSTED_ORIGINS: ${PUBLIC_ORIGIN:-}
+      DJANGO_SCRIPT_NAME: ${SCRIPT_NAME:-/me}
+      DJANGO_DB_PATH: /data/db.sqlite3
+      DJANGO_STATIC_ROOT: /static
+      DJANGO_SUPERUSER_USERNAME: ${DJANGO_SUPERUSER_USERNAME:-}
+      DJANGO_SUPERUSER_EMAIL: ${DJANGO_SUPERUSER_EMAIL:-}
+      DJANGO_SUPERUSER_PASSWORD: ${DJANGO_SUPERUSER_PASSWORD:-}
+    volumes:
+      - ${DATA_PATH:-./data}:/data
+      - static:/static
+
   web:
-    image: nginx:alpine
+    build: ./frontend
     container_name: portfolio
     restart: unless-stopped
+    depends_on:
+      - api
     ports:
       - "127.0.0.1:8098:80"
     volumes:
-      - ./site:/usr/share/nginx/html:ro
-      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - static:/static:ro
+
+volumes:
+  static:
