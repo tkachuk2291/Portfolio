@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base href="/me/">
+<title>Anton Tkachuk — Python Backend Developer</title>
+<meta name="description" content="Python backend developer (Django, DRF, PostgreSQL, Celery, Redis). Live projects, demos and contacts in one place.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Anton Tkachuk — Python Backend Developer">
+<meta property="og:description" content="Django · DRF · PostgreSQL · Celery · Redis. 10+ live products I built and run myself. Try the demos.">
+<meta property="og:image" content="https://server.tail637fbe.ts.net:8443/me/avatar.jpg">
+<meta property="og:url" content="https://server.tail637fbe.ts.net:8443/me/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#07100d">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%2307100d'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='30' fill='%23e3c48f'>AT</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07100d;--bg2:#0b1713;--card:rgba(255,255,255,.035);--card-h:rgba(255,255,255,.06);
+  --line:rgba(227,196,143,.14);--line2:rgba(255,255,255,.08);
+  --text:#efe9df;--muted:#9fa9a2;--dim:#6d7872;
+  --gold:#e3c48f;--gold2:#b8945a;--green:#5fd4a0;
+  --r:20px;--serif:"Instrument Serif",Georgia,serif;--sans:Inter,system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font:400 16px/1.6 var(--sans);min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.aurora{position:fixed;inset:-20vmax;z-index:-2;pointer-events:none;filter:blur(80px);opacity:.55}
+.aurora i{position:absolute;border-radius:50%;animation:drift 26s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:55vmax;height:55vmax;left:5%;top:-5%;background:radial-gradient(circle,#123d2c 0,transparent 65%)}
+.aurora i:nth-child(2){width:45vmax;height:45vmax;right:0;top:20%;background:radial-gradient(circle,#3a2e17 0,transparent 65%);animation-delay:-9s}
+.aurora i:nth-child(3){width:50vmax;height:50vmax;left:25%;bottom:-10%;background:radial-gradient(circle,#0f2a24 0,transparent 65%);animation-delay:-17s}
+@keyframes drift{to{transform:translate(6vmax,-4vmax) scale(1.12)}}
+.grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence baseFrequency='.85' numOctaves='3'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.top{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:linear-gradient(var(--bg) 0,rgba(7,16,13,.7));border-bottom:1px solid transparent;transition:border-color .3s}
+.top.s{border-color:var(--line2)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.mark{font-family:var(--serif);font-size:24px;letter-spacing:.5px;color:var(--gold)}
+.mark span{color:var(--text);opacity:.5;font-size:15px;font-family:var(--sans);margin-left:10px;letter-spacing:0}
+.tools{display:flex;gap:8px;align-items:center}
+.nav{display:flex;gap:22px;margin-right:14px;font-size:14px;color:var(--muted)}
+.nav a:hover{color:var(--text)}
+.pill{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:99px;border:1px solid var(--line2);background:var(--card);color:var(--text);font:500 13px var(--sans);cursor:pointer;transition:.25s}
+.pill:hover{border-color:var(--gold2);background:var(--card-h)}
+.lang b{opacity:.4;font-weight:500}.lang b.on{opacity:1;color:var(--gold)}
+.hero{padding:70px 0 40px;display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center}
+.ph{position:relative;width:250px;height:250px}
+.ph img{width:100%;height:100%;object-fit:cover;border-radius:50%;position:relative;z-index:1;border:1px solid var(--line)}
+.ph:before{content:"";position:absolute;inset:-10px;border-radius:50%;background:conic-gradient(from 0deg,var(--gold),transparent 30%,var(--green) 55%,transparent 80%,var(--gold));animation:spin 14s linear infinite;opacity:.65;-webkit-mask:radial-gradient(circle,transparent 61%,#000 62%);mask:radial-gradient(circle,transparent 61%,#000 62%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.status{display:inline-flex;align-items:center;gap:9px;font-size:13px;color:var(--green);border:1px solid rgba(95,212,160,.25);background:rgba(95,212,160,.06);padding:6px 14px;border-radius:99px;margin-bottom:22px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(95,212,160,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(95,212,160,0)}100%{box-shadow:0 0 0 0 rgba(95,212,160,0)}}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(48px,7vw,84px);line-height:1;letter-spacing:-.5px}
+h1 em{color:var(--gold);font-style:italic}
+.role{margin-top:14px;font-size:clamp(18px,2.2vw,22px);color:var(--text);font-weight:500}
+.role span{color:var(--muted);font-weight:400}
+.lead{margin-top:18px;max-width:560px;color:var(--muted);font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 22px;border-radius:14px;font:600 15px var(--sans);transition:.25s;border:1px solid var(--line2);background:var(--card)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn:hover{transform:translateY(-2px);border-color:var(--gold2)}
+.btn.main{background:linear-gradient(135deg,#f0d9ad,var(--gold) 45%,var(--gold2));color:#1a140a;border:0;box-shadow:0 10px 30px -10px rgba(227,196,143,.5)}
+.btn.main:hover{box-shadow:0 16px 40px -12px rgba(227,196,143,.7)}
+.socials{display:flex;gap:10px;margin-top:16px}
+.ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;border:1px solid var(--line2);background:var(--card);color:var(--muted);transition:.25s}
+.ic svg{width:19px;height:19px}
+.ic:hover{color:var(--gold);border-color:var(--gold2);transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line2);border:1px solid var(--line2);border-radius:var(--r);overflow:hidden;margin:30px 0 10px}
+.stat{background:var(--bg);padding:26px 22px}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:46px;line-height:1;color:var(--gold)}
+.stat span{display:block;margin-top:10px;font-size:13.5px;color:var(--muted);line-height:1.45}
+section{padding:80px 0 10px}
+.eyebrow{font:500 12px var(--mono);letter-spacing:2.5px;text-transform:uppercase;color:var(--gold2);display:flex;align-items:center;gap:12px}
+.eyebrow:after{content:"";height:1px;width:60px;background:var(--line)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(36px,5vw,54px);line-height:1.05;margin-top:12px}
+h2 em{font-style:italic;color:var(--gold)}
+.sub{color:var(--muted);margin-top:12px;max-width:620px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 22px}
+.chip{height:36px;padding:0 16px;border-radius:99px;border:1px solid var(--line2);background:transparent;color:var(--muted);font:500 13.5px var(--sans);cursor:pointer;transition:.2s}
+.chip:hover{color:var(--text)}
+.chip.on{background:var(--gold);color:#1a140a;border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{position:relative;border:1px solid var(--line2);background:var(--card);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;transition:border-color .3s,transform .3s,background .3s;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(600px circle at var(--mx,50%) var(--my,0%),rgba(227,196,143,.08),transparent 40%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{border-color:var(--line);transform:translateY(-3px);background:var(--card-h)}
+.card:hover:before{opacity:1}
+.card.feat{grid-column:span 2}
+.card.hide{display:none}
+.ch{display:flex;align-items:flex-start;gap:16px}
+.emo{width:52px;height:52px;flex:none;border-radius:15px;display:grid;place-items:center;font-size:26px;background:linear-gradient(145deg,rgba(227,196,143,.16),rgba(95,212,160,.06));border:1px solid var(--line)}
+.card h3{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1}
+.handle{font:500 12.5px var(--mono);color:var(--dim);margin-top:4px}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.bd{font:500 11px var(--mono);letter-spacing:.5px;text-transform:uppercase;padding:4px 9px;border-radius:7px;white-space:nowrap}
+.bd.live{color:var(--green);background:rgba(95,212,160,.08);border:1px solid rgba(95,212,160,.2)}
+.bd.demo{color:var(--gold);background:rgba(227,196,143,.08);border:1px solid rgba(227,196,143,.2)}
+.bd.priv{color:var(--muted);background:rgba(255,255,255,.04);border:1px solid var(--line2)}
+.card p{color:var(--muted);margin:16px 0 0;font-size:15px}
+.card ul{list-style:none;margin:14px 0 0;display:grid;gap:7px}
+.card li{color:var(--text);opacity:.85;font-size:14.5px;padding-left:20px;position:relative}
+.card li:before{content:"";position:absolute;left:3px;top:.62em;width:6px;height:6px;border-radius:2px;background:var(--gold2);transform:rotate(45deg)}
+.feat ul{grid-template-columns:1fr 1fr;column-gap:24px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.tags span{font:500 12px var(--mono);color:var(--muted);padding:4px 9px;border-radius:7px;background:rgba(255,255,255,.035);border:1px solid var(--line2)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:22px}
+.a{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:11px;font:600 13.5px var(--sans);border:1px solid var(--line2);transition:.2s}
+.a svg{width:15px;height:15px}
+.a:hover{border-color:var(--gold2);color:var(--gold)}
+.a.p{background:var(--text);color:#0a120f;border-color:var(--text)}
+.a.p:hover{background:var(--gold);border-color:var(--gold);color:#1a140a}
+.tl{margin-top:36px;position:relative;display:grid;gap:16px}
+.job{display:grid;grid-template-columns:220px 1fr;gap:30px;padding:28px;border:1px solid var(--line2);border-radius:var(--r);background:var(--card)}
+.when{font:500 13px var(--mono);color:var(--gold2)}
+.co{font-family:var(--serif);font-size:26px;line-height:1.15;margin-top:8px}
+.ttl{color:var(--muted);font-size:14px;margin-top:4px}
+.job ul{list-style:none;display:grid;gap:9px}
+.job li{color:var(--muted);font-size:15px;padding-left:20px;position:relative}
+.job li b{color:var(--text);font-weight:600}
+.job li:before{content:"";position:absolute;left:3px;top:.62em;width:6px;height:6px;border-radius:2px;background:var(--gold2);transform:rotate(45deg)}
+.stack{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.sg{padding:24px;border:1px solid var(--line2);border-radius:var(--r);background:var(--card)}
+.sg h4{font:500 12px var(--mono);letter-spacing:2px;text-transform:uppercase;color:var(--gold2);margin-bottom:14px}
+.sg div{display:flex;flex-wrap:wrap;gap:7px}
+.sg span{font-size:14px;padding:6px 12px;border-radius:10px;border:1px solid var(--line2);background:rgba(255,255,255,.02)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
+.box{padding:28px;border:1px solid var(--line2);border-radius:var(--r);background:var(--card)}
+.box h4{font-family:var(--serif);font-weight:400;font-size:26px;margin-bottom:14px}
+.box ul{list-style:none;display:grid;gap:12px}
+.box li{display:flex;gap:12px;color:var(--muted);font-size:15px}
+.box li i{font-style:normal;flex:none}
+.box li b{color:var(--text);font-weight:500;display:block}
+.final{margin:90px 0 0;padding:64px 40px;text-align:center;border-radius:28px;border:1px solid var(--line);background:radial-gradient(ellipse at top,rgba(227,196,143,.12),transparent 60%),var(--card);position:relative;overflow:hidden}
+.final h2{font-size:clamp(40px,6vw,68px)}
+.final .sub{margin:14px auto 0}
+.final .cta{justify-content:center}
+footer{padding:40px 0 50px;text-align:center;color:var(--dim);font-size:13px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);opacity:0;background:var(--text);color:#0a120f;padding:12px 20px;border-radius:12px;font:600 14px var(--sans);transition:.35s;z-index:50;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:900px){
+  .nav{display:none}
+  .hero{grid-template-columns:1fr;text-align:center;gap:34px;padding-top:44px}
+  .ph{width:190px;height:190px;margin:0 auto}
+  .lead{margin-left:auto;margin-right:auto}
+  .cta,.socials{justify-content:center}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:1fr}
+  .card.feat{grid-column:auto}
+  .feat ul{grid-template-columns:1fr}
+  .job{grid-template-columns:1fr;gap:16px}
+  .stack{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .wrap{padding:0 16px}
+  .mark span{display:none}
+  .btn{flex:1 1 100%;justify-content:center}
+  .card{padding:22px}
+  .badges{margin-left:0;width:100%;order:3}
+  .ch{flex-wrap:wrap}
+  .stat b{font-size:38px}
+  .final{padding:48px 22px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="aurora"><i></i><i></i><i></i></div><div class="grain"></div>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#" class="mark">A.T.<span>Python Backend</span></a>
+    <div class="tools">
+      <nav class="nav">
+        <a href="#work" data-i="nav_work"></a>
+        <a href="#exp" data-i="nav_exp"></a>
+        <a href="#stack" data-i="nav_stack"></a>
+        <a href="#contact" data-i="nav_contact"></a>
+      </nav>
+      <button class="pill lang" id="lang" aria-label="Language"><b data-l="en">EN</b>/<b data-l="uk">UA</b></button>
+      <button class="pill" id="share"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span data-i="share"></span></button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="ph rv"><img src="avatar.jpg" alt="Anton Tkachuk" width="250" height="250"></div>
+    <div class="rv">
+      <div class="status"><i></i><span data-i="status"></span></div>
+      <h1>Anton <em>Tkachuk</em></h1>
+      <div class="role">Python Backend Developer <span>· Django · DRF · PostgreSQL · Celery · Redis</span></div>
+      <p class="lead" data-i="lead"></p>
+      <div class="cta" id="cta"></div>
+      <div class="socials" id="socials"></div>
+    </div>
+  </div>
+
+  <div class="stats rv" id="stats"></div>
+
+  <section id="work">
+    <div class="eyebrow rv" data-i="work_eb"></div>
+    <h2 class="rv" data-i="work_h"></h2>
+    <p class="sub rv" data-i="work_sub"></p>
+    <div class="chips rv" id="chips"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="exp">
+    <div class="eyebrow rv" data-i="exp_eb"></div>
+    <h2 class="rv" data-i="exp_h"></h2>
+    <div class="tl" id="tl"></div>
+  </section>
+
+  <section id="stack">
+    <div class="eyebrow rv" data-i="stack_eb"></div>
+    <h2 class="rv" data-i="stack_h"></h2>
+    <div class="stack" id="sg"></div>
+    <div class="two">
+      <div class="box rv"><h4 data-i="hl_h"></h4><ul id="hl"></ul></div>
+      <div class="box rv"><h4 data-i="ed_h"></h4><ul id="ed"></ul></div>
+    </div>
+  </section>
+
+  <div class="final rv" id="contact">
+    <div class="eyebrow" style="justify-content:center" data-i="c_eb"></div>
+    <h2 data-i="c_h"></h2>
+    <p class="sub" data-i="c_sub"></p>
+    <div class="cta" id="cta2"></div>
+  </div>
+</main>
+<footer><span data-i="foot"></span></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const CONTACT={
+  telegram:"https://t.me/ant2291",
+  email:"anton.tkachuk.dev@gmail.com",
+  github:"https://github.com/tkachuk2291",
+  linkedin:"https://www.linkedin.com/in/anton-tkachuk2291/",
+  cv:"https://drive.google.com/file/d/1jzHy2QPYyS3Rav5vRGxVNgBufqw9f3xk/view",
+  djinni:""
+};
+const GH="https://github.com/tkachuk2291/";
+const I={
+  tg:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.6.2 1.4 1.4Z"/></svg>',
+  mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>',
+  gh:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>',
+  li:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM7.1 20.5H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>',
+  dj:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>',
+  play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.9l10-6.5a1 1 0 0 0 0-1.8l-10-6.5A1 1 0 0 0 8 5.5Z"/></svg>',
+  web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>',
+  code:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>'
+};
+const T={
+en:{
+  nav_work:"Projects",nav_exp:"Experience",nav_stack:"Stack",nav_contact:"Contact",share:"Share",
+  status:"Open to Python / Django backend roles · remote or hybrid",
+  lead:"I build backend systems that hold up in production. By day: a 13-module healthcare platform on Django / DRF. Beyond that, I design, ship and host my own products end to end: 10+ live Telegram bots and Mini Apps you can try right now.",
+  b_tg:"Message me on Telegram",b_mail:"Email",
+  stats:[["2.5+","years of commercial Python / Django"],["189","Jira tickets resolved in 12 months, 30+ / month lately"],["13","modules of a production healthcare system"],["10+","live products I built, deployed and run myself"]],
+  work_eb:"Selected work",work_h:"Don't take my word — <em>try it live</em>",
+  work_sub:"Every project below is running on my own server right now: Docker, monitoring, access control and demo quotas included. Open a bot and test it in 10 seconds.",
+  f_all:"All",f_ai:"AI & ML",f_app:"Mini Apps & web",f_auto:"Automation",
+  open_bot:"Open the bot",open_site:"Website",code:"Code",
+  b_live:"Live",b_demo:"Free demo",b_priv:"Private",b_inv:"Invite-only",
+  exp_eb:"Experience",exp_h:"Where I've <em>shipped</em>",
+  stack_eb:"Toolbox",stack_h:"What I work <em>with</em>",
+  sg:[["Backend","Python 3.10+|Django|DRF|FastAPI|aiohttp|SQLAlchemy|asyncio|Celery"],["Data & infra","PostgreSQL|Redis|SQLite|Docker|Compose|Nginx|Linux|Tailscale"],["AI, bots & more","aiogram 3|Mini Apps|Claude|Gemini API|faster-whisper|llama.cpp|PyTest|React"]],
+  hl_h:"Community & highlights",
+  hl:[["🏆","Finalist — FutureSimpleHack by Unit.City",""],["⚡","USB Hackathon 2.0, Futura Case Day","From scratch to MVP"],["🎤","Volunteer at fwdays'24","Python + DS and JavaScript conferences"]],
+  ed_h:"Education & languages",
+  ed:[["🎓","Mate academy — Python Developer","Certificate, 2024 · plus Front-end course, 271+ tasks"],["🏛","KNEU named after V. Hetman","Master's, International Business"],["🌍","Ukrainian — native · English — B2","Weekly speaking practice with a native speaker"]],
+  c_eb:"Let's talk",c_h:"Have a backend to <em>build</em>?",
+  c_sub:"I reply fast on Telegram. Tell me about the product and the team — we can set up a call this week.",
+  b_cv:"Download CV",
+  foot:"Anton Tkachuk · Kyiv, Ukraine · this page is self-hosted too",
+  copied:"Link copied"
+},
+uk:{
+  nav_work:"Проєкти",nav_exp:"Досвід",nav_stack:"Стек",nav_contact:"Контакти",share:"Поділитись",
+  status:"Відкритий до Python / Django backend · remote або hybrid",
+  lead:"Будую бекенд, який витримує продакшн. Основна робота — медична інформаційна система на Django / DRF із 13 модулів. Поза нею я сам проєктую, запускаю й хостю власні продукти: 10+ живих Telegram-ботів і Mini Apps, які можна спробувати просто зараз.",
+  b_tg:"Написати в Telegram",b_mail:"Email",
+  stats:[["2.5+","роки комерційного Python / Django"],["189","Jira-тікетів за 12 місяців, останні пів року 30+ / міс"],["13","модулів продакшн-системи в медицині"],["10+","живих продуктів, які я зробив і підтримую сам"]],
+  work_eb:"Обрані роботи",work_h:"Не вірте на слово — <em>спробуйте</em>",
+  work_sub:"Усе нижче працює просто зараз на моєму сервері: Docker, моніторинг, контроль доступу та демо-ліміти. Відкрийте бота й перевірте за 10 секунд.",
+  f_all:"Усі",f_ai:"AI та ML",f_app:"Mini Apps і веб",f_auto:"Автоматизація",
+  open_bot:"Відкрити бота",open_site:"Сайт",code:"Код",
+  b_live:"Працює",b_demo:"Безкоштовне демо",b_priv:"Приватний",b_inv:"За запрошенням",
+  exp_eb:"Досвід",exp_h:"Де я <em>працював</em>",
+  stack_eb:"Інструменти",stack_h:"З чим я <em>працюю</em>",
+  sg:[["Backend","Python 3.10+|Django|DRF|FastAPI|aiohttp|SQLAlchemy|asyncio|Celery"],["Дані та інфра","PostgreSQL|Redis|SQLite|Docker|Compose|Nginx|Linux|Tailscale"],["AI, боти та інше","aiogram 3|Mini Apps|Claude|Gemini API|faster-whisper|llama.cpp|PyTest|React"]],
+  hl_h:"Спільнота та досягнення",
+  hl:[["🏆","Фіналіст FutureSimpleHack від Unit.City",""],["⚡","USB Hackathon 2.0, Futura Case Day","Від нуля до MVP"],["🎤","Волонтер fwdays'24","Конференції Python + DS та JavaScript"]],
+  ed_h:"Освіта та мови",
+  ed:[["🎓","Mate academy — Python Developer","Сертифікат, 2024 · також Front-end курс, 271+ задача"],["🏛","КНЕУ імені Вадима Гетьмана","Магістр, міжнародний бізнес"],["🌍","Українська — рідна · English — B2","Щотижнева розмовна практика з носієм"]],
+  c_eb:"Контакти",c_h:"Потрібен <em>бекенд</em>?",
+  c_sub:"У Telegram відповідаю швидко. Розкажіть про продукт і команду — домовимось про дзвінок цього ж тижня.",
+  b_cv:"Завантажити CV",
+  foot:"Антон Ткачук · Київ, Україна · ця сторінка теж на моєму сервері",
+  copied:"Посилання скопійовано"
+}};
+const P=[
+ {id:"voice",emo:"🎙",feat:1,cat:["ai","app"],name:"TranscribeBot",bot:"undecode_voice_bot",repo:"TranscribeBot",b:["live","demo"],
+  tags:["faster-whisper","GigaAM","Claude","aiogram 3","Mini App","python-docx","Docker"],
+  en:["Voice, audio or video → a structured Word document: who spoke, what was said, the summary, decisions and tasks.",["Speech recognised locally on CPU — Whisper + GigaAM, auto RU / UK / EN","Claude fixes misheard words and analyses the conversation","Mini App for any file size: upload, live status, ETA, result viewer","Model loads on demand and unloads when idle (1 GB → 210 MB RAM)"]],
+  uk:["Голосове, аудіо чи відео → структурований Word-документ: хто говорив, що сказав, підсумок, рішення та задачі.",["Розпізнавання локально на CPU — Whisper + GigaAM, автовизначення RU / UK / EN","Claude виправляє помилки розпізнавання й аналізує розмову","Mini App для файлів будь-якого розміру: завантаження, статус, ETA, перегляд","Модель вантажиться за запитом і вивантажується в простої (1 ГБ → 210 МБ RAM)"]]},
+ {id:"price",emo:"🛒",cat:["app"],name:"PriceBot",bot:"products_ukr_bot",repo:"PriceBot",b:["live","demo"],
+  tags:["async scraping","Mini App","HMAC auth","Docker"],
+  en:["Hotline for groceries: one search across Сільпо, АТБ, Фора, Varus, Novus, Metro, Ашан and more — sorted by price per kg / l.",["Parallel live search across 10+ chains","Sort by price, unit price or discount; availability","Promo sync; API signed with Telegram initData HMAC"]],
+  uk:["Hotline для продуктів: один пошук по Сільпо, АТБ, Фора, Varus, Novus, Metro, Ашан та інших — з сортуванням за ціною за кг / л.",["Паралельний живий пошук по 10+ мережах","Сортування за ціною, ціною за одиницю чи знижкою; наявність","Синхронізація акцій; API підписане Telegram initData HMAC"]]},
+ {id:"cal",emo:"🍝",cat:["ai"],name:"CalCalculator",bot:"calculate_food_bot",repo:"CalCalculator",b:["live","demo"],
+  tags:["Qwen3-VL","llama.cpp","local LLM","aiogram 3"],
+  en:["Send a photo of your plate — get calories, protein, fat and carbs for every component.",["Local vision model (Qwen3-VL), no paid cloud AI","Learns from your corrections of grams and dishes","Accuracy evaluated on the Nutrition5k dataset"]],
+  uk:["Надішліть фото тарілки — отримайте калорії, білки, жири й вуглеводи для кожного інгредієнта.",["Локальна vision-модель (Qwen3-VL), без платного хмарного AI","Вчиться на ваших виправленнях грамів і страв","Точність перевірена на датасеті Nutrition5k"]]},
+ {id:"link",emo:"🔗",cat:["ai","auto"],name:"LinkBot",bot:"link_parcer_bot",repo:"LinkBot",b:["live","demo"],
+  tags:["yt-dlp","ffmpeg","Gemini","Claude fallback"],
+  en:["Drop an Instagram, TikTok or YouTube link — get the video back with a short AI summary. Articles get a summary.",["Works in private chats and in channels as admin","Photo posts with music become a video","Retry queue and catch-up after network outages"]],
+  uk:["Киньте посилання на Instagram, TikTok чи YouTube — отримаєте відео з коротким AI-підсумком. Для статей — підсумок.",["Працює в особистих чатах і в каналах як адмін","Фото-пости з музикою перетворює на відео","Черга повторів і догоняння після збоїв мережі"]]},
+ {id:"sklad",emo:"📦",cat:["ai","auto"],name:"ProductSklad",bot:"product_sklad_bot",repo:"ProductSklad",b:["live","demo"],
+  tags:["async SQLAlchemy","RapidOCR","barcodes","Open Food Facts"],
+  en:["Warehouse stock with expiry dates, shared with your team via an invite link.",["Barcode from a photo (EAN / UPC / GS1 / DataMatrix)","Local OCR reads production & expiry dates from the package","Alerts for expired and soon-to-expire items"]],
+  uk:["Облік товарів на складах із термінами придатності, спільний доступ за посиланням.",["Штрихкод з фото (EAN / UPC / GS1 / DataMatrix)","Локальний OCR читає дати виробництва й придатності з упаковки","Сповіщення про прострочені та ті, що скоро спливуть"]]},
+ {id:"aux",emo:"🎓",cat:["app"],name:"Auxilium",bot:"Auxilium_Helpers_bot",site:"https://server.tail637fbe.ts.net:8443/auxilium/",repo:"AuxiliumBot",b:["live"],
+  tags:["Website + Mini App","in-place admin","analytics","Bot API"],
+  en:["Website and Mini App for a student community: catalogue of verified authors with search, packages, partners and rules.",["One codebase — regular site and Telegram Mini App","Admins edit content right on the page, login via one-time bot link","Visit analytics streamed into my admin bot"]],
+  uk:["Сайт і Mini App для студентської спільноти: каталог перевірених авторів з пошуком, пакети, партнери, правила.",["Одна кодова база — звичайний сайт і Telegram Mini App","Адміни редагують контент прямо на сторінці, вхід через одноразове посилання від бота","Аналітика відвідувань — в моєму адмін-боті"]]},
+ {id:"admin",emo:"🛰",feat:1,cat:["auto","ai"],name:"AdminBot — control center",b:["priv"],
+  tags:["systemd","Docker API","Mini App","access control","Claude bridge"],
+  en:["The backbone behind all of the above: one Telegram channel + Mini App that runs my whole fleet of bots.",["Health monitoring, crash alerts, grouped incidents","Access requests with Allow / Deny, per-bot whitelists","Demo quotas: daily limits, resets, unlimited users","Voice or text → task for Claude Code, with confirmation"]],
+  uk:["Хребет усього вище: один Telegram-канал + Mini App, що керує всіма моїми ботами.",["Моніторинг, алерти падінь, групування інцидентів","Запити доступу з Allow / Deny, білі списки для кожного бота","Демо-ліміти: денні квоти, скидання, безлімітні користувачі","Голос або текст → задача для Claude Code з підтвердженням"]]},
+ {id:"job",emo:"💼",cat:["ai","auto"],name:"JobAntonioBot",b:["priv"],
+  tags:["Playwright","Claude","RSS","scheduler"],
+  en:["Personal job-search assistant: collects vacancies from DOU, Djinni and LinkedIn, filters them and writes a cover letter for each fit.",["Applies through a real browser — only after I press Apply","Level, stop-word and duplicate filters","Retry queue for failed applications"]],
+  uk:["Особистий асистент з пошуку роботи: збирає вакансії з DOU, Djinni і LinkedIn, фільтрує й пише супровідний лист для кожної.",["Відгукується через справжній браузер — лише після мого «Apply»","Фільтри за рівнем, стоп-словами й дублями","Черга повторів для невдалих відгуків"]]},
+ {id:"print",emo:"🖨",cat:["auto"],name:"PrinterBot",b:["priv"],
+  tags:["OCR","tesseract","Docker","IoT"],
+  en:["Watches my Bambu Lab 3D printer overnight and survives power cuts.",["Reads printer state from screenshots with local OCR","Checks print quality through the camera","Resumes the print by itself when power returns"]],
+  uk:["Стежить за моїм 3D-принтером Bambu Lab вночі й переживає відключення світла.",["Читає стан принтера зі скриншотів локальним OCR","Перевіряє якість друку через камеру","Сам відновлює друк, коли світло повертається"]]},
+ {id:"santa",emo:"🎅",cat:["app"],name:"SantaBot",bot:"secrett_santaaa_bot",b:["live","inv"],
+  tags:["Mini App","draw algorithm","approvals"],
+  en:["Secret Santa for friends and teams with an organizer dashboard.",["Budget, date, rules, exclusion pairs, reminders","Fair draw; everyone gets their recipient privately"]],
+  uk:["Таємний Санта для друзів і команд з панеллю організатора.",["Бюджет, дата, правила, пари-виключення, нагадування","Чесне жеребкування; кожен отримує свого отримувача приватно"]]},
+ {id:"eng",emo:"🧩",cat:["ai","auto"],name:"More bots",b:[],
+  links:[["EngBegginerBot","EngBegginerBot"],["ComplimentsBot","ComplimentsBot"],["AllBot","AllBot"]],
+  tags:["Gemini","Telethon","HTTP control API","scheduler"],
+  en:["Smaller tools I use every day.",["<b>EngBegginerBot</b> — English tutor on Gemini: chat, dictionary, irregular verbs, graded homework","<b>ComplimentsBot</b> — scheduled Gemini messages with an HTTP control API","<b>AllBot</b> — Telethon userbot for personal automation"]],
+  uk:["Менші інструменти, якими користуюсь щодня.",["<b>EngBegginerBot</b> — репетитор англійської на Gemini: чат, словник, неправильні дієслова, домашки з оцінкою","<b>ComplimentsBot</b> — повідомлення від Gemini за розкладом з HTTP API керування","<b>AllBot</b> — Telethon-юзербот для особистої автоматизації"]]}
+];
+const J=[
+ {when:"Oct 2025 — now",co:"DP «INFOTECH»",
+  en:["Backend Developer · Python / Django",["<b>189 Jira tickets in 12 months</b> across 13 modules of a production Django / DRF healthcare system — 30+ / month lately","Built the backend of the <b>day-hospital module</b>: treatment plans, permission registry, completion / cancellation, print flow, referrals and appointments","Fixed PostgreSQL / Redis bottlenecks and optimised APIs: <b>~20–30% faster</b> on measured tasks","Celery background jobs, Django i18n, unit tests, docs that cut onboarding time"]],
+  uk:["Backend Developer · Python / Django",["<b>189 Jira-тікетів за 12 місяців</b> у 13 модулях продакшн-системи на Django / DRF у медицині — останнім часом 30+ / міс","Бекенд <b>модуля денного стаціонару</b>: плани лікування, реєстр дозволів, завершення / скасування, друк, направлення та записи","Усунув вузькі місця PostgreSQL / Redis і оптимізував API: <b>~20–30% швидше</b> на виміряних задачах","Celery-задачі, Django i18n, юніт-тести, документація, що скоротила онбординг"]]},
+ {when:"Feb 2025 — Aug 2025",co:"IP Net",
+  en:["Python / Full Stack Developer · Django + Vue",["Commercial web platform with admin panel: Django + DRF backend, Vue / Nuxt frontend","Async SMS sending with Celery + Redis: <b>~20% faster</b> system performance","REST API for the Nuxt frontend, fixed production security issues"]],
+  uk:["Python / Full Stack Developer · Django + Vue",["Комерційна веб-платформа з адмінкою: Django + DRF бекенд, Vue / Nuxt фронтенд","Асинхронна розсилка SMS через Celery + Redis: <b>~20% швидше</b>","REST API для Nuxt, виправлення вразливостей у продакшні"]]},
+ {when:"Feb 2024 — Feb 2025",co:"CHM software Ltd.",
+  en:["Python Developer",["Centralised logging and error monitoring: <b>~20% faster</b> incident resolution","Auto-shutdown on critical failures: <b>~30% less</b> lost data","Optimised data pipelines; React UI that helped validate a startup idea"]],
+  uk:["Python Developer",["Централізоване логування й моніторинг помилок: <b>~20% швидше</b> усунення інцидентів","Автозупинка при критичних збоях: <b>~30% менше</b> втрачених даних","Оптимізація пайплайнів обробки даних; React-інтерфейс для перевірки стартап-ідеї"]]}
+];
+let L=localStorage.getItem("lang")||((navigator.language||"").startsWith("uk")||(navigator.language||"").startsWith("ru")?"uk":"en");
+let F="all";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function btns(t){
+  let h=`<a class="btn main" href="${CONTACT.telegram}" target="_blank" rel="noopener">${I.tg}${t.b_tg}</a><a class="btn" href="${CONTACT.cv}" target="_blank" rel="noopener">📄 ${t.b_cv}</a><a class="btn" href="mailto:${CONTACT.email}">${I.mail}${t.b_mail}</a>`;
+  return h;
+}
+function render(){
+  const t=T[L];document.documentElement.lang=L==="uk"?"uk":"en";
+  document.querySelectorAll("[data-i]").forEach(e=>e.innerHTML=t[e.dataset.i]);
+  document.querySelectorAll("#lang b").forEach(b=>b.classList.toggle("on",b.dataset.l===L));
+  $("#cta").innerHTML=btns(t);
+  $("#cta2").innerHTML=btns(t);
+  let s=`<a class="ic" href="${CONTACT.github}" target="_blank" rel="noopener" aria-label="GitHub">${I.gh}</a>`;
+  if(CONTACT.linkedin)s+=`<a class="ic" href="${CONTACT.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${I.li}</a>`;
+  if(CONTACT.djinni)s+=`<a class="ic" href="${CONTACT.djinni}" target="_blank" rel="noopener" aria-label="Djinni">${I.dj}</a>`;
+  s+=`<a class="ic" href="${CONTACT.telegram}" target="_blank" rel="noopener" aria-label="Telegram">${I.tg}</a><a class="ic" href="mailto:${CONTACT.email}" aria-label="Email">${I.mail}</a>`;
+  $("#socials").innerHTML=s;
+  $("#stats").innerHTML=t.stats.map(([b,s])=>`<div class="stat"><b data-n="${b}">${b}</b><span>${s}</span></div>`).join("");
+  $("#chips").innerHTML=["all","ai","app","auto"].map(k=>`<button class="chip${F===k?" on":""}" data-f="${k}">${t["f_"+k]}</button>`).join("");
+  $("#grid").innerHTML=P.map(p=>{
+    const [d,li]=p[L];
+    const bd=p.b.map(k=>`<span class="bd ${k==="inv"?"priv":k}">${t["b_"+k]}</span>`).join("");
+    let a="";
+    if(p.bot)a+=`<a class="a p" href="https://t.me/${p.bot}" target="_blank" rel="noopener">${I.play}${t.open_bot}</a>`;
+    if(p.site)a+=`<a class="a" href="${p.site}" target="_blank" rel="noopener">${I.web}${t.open_site}</a>`;
+    if(p.repo)a+=`<a class="a" href="${GH+p.repo}" target="_blank" rel="noopener">${I.code}${t.code}</a>`;
+    (p.links||[]).forEach(([n,r])=>a+=`<a class="a" href="${GH+r}" target="_blank" rel="noopener">${I.code}${n}</a>`);
+    return `<article class="card rv${p.feat?" feat":""}${F!=="all"&&!p.cat.includes(F)?" hide":""}">
+      <div class="ch"><div class="emo">${p.emo}</div><div><h3>${esc(p.name)}</h3>${p.bot?`<div class="handle">@${p.bot}</div>`:""}</div><div class="badges">${bd}</div></div>
+      <p>${d}</p>${li.length?`<ul>${li.map(x=>`<li>${x}</li>`).join("")}</ul>`:""}
+      <div class="tags">${p.tags.map(x=>`<span>${x}</span>`).join("")}</div>
+      ${a?`<div class="acts">${a}</div>`:""}</article>`;
+  }).join("");
+  $("#tl").innerHTML=J.map(j=>{const [r,li]=j[L];return `<div class="job rv"><div><div class="when">${j.when}</div><div class="co">${j.co}</div><div class="ttl">${r}</div></div><ul>${li.map(x=>`<li>${x}</li>`).join("")}</ul></div>`}).join("");
+  $("#sg").innerHTML=t.sg.map(([h,v])=>`<div class="sg rv"><h4>${h}</h4><div>${v.split("|").map(x=>`<span>${x}</span>`).join("")}</div></div>`).join("");
+  const li=a=>a.map(([i,b,s])=>`<li><i>${i}</i><span><b>${b}</b>${s}</span></li>`).join("");
+  $("#hl").innerHTML=li(t.hl);$("#ed").innerHTML=li(t.ed);
+  observe();
+}
+let io;
+function observe(){
+  if(!io)io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -40px 0px"});
+  document.querySelectorAll(".rv:not(.in)").forEach(e=>io.observe(e));
+}
+document.addEventListener("click",e=>{
+  const c=e.target.closest(".chip");
+  if(c){F=c.dataset.f;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===c));
+    document.querySelectorAll("#grid .card").forEach((el,i)=>{el.classList.toggle("hide",F!=="all"&&!P[i].cat.includes(F));el.classList.add("in")});}
+});
+$("#lang").onclick=()=>{L=L==="en"?"uk":"en";localStorage.setItem("lang",L);render();document.querySelectorAll(".rv").forEach(e=>e.classList.add("in"))};
+$("#share").onclick=async()=>{
+  const url=location.href.split("#")[0];
+  if(navigator.share){try{await navigator.share({title:document.title,url});return}catch(_){}}
+  try{await navigator.clipboard.writeText(url)}catch(_){}
+  const t=$("#toast");t.textContent=T[L].copied;t.classList.add("on");setTimeout(()=>t.classList.remove("on"),1800);
+};
+document.addEventListener("pointermove",e=>{const c=e.target.closest&&e.target.closest(".card");if(c){const r=c.getBoundingClientRect();c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px")}});
+addEventListener("scroll",()=>$("#top").classList.toggle("s",scrollY>10),{passive:true});
+render();
+</script>
+</body>
+</html>
