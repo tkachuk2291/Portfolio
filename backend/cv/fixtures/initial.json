@@ -210,8 +210,8 @@
    "site": "https://server.tail637fbe.ts.net:8443/auxilium/",
    "is_live": true,
    "description": "Website + Telegram Mini App for a student community: author catalogue with search, packages, partners.",
-   "how_built": "One codebase for web and Mini App, in-page admin editing with one-time bot login, visit analytics.",
-   "tech": "Mini App, Web, Analytics"
+   "how_built": "Rebuilt on Django + DRF + React: REST API with Telegram initData auth, aiogram bot as a Django management command on the same DB, React Mini App, OpenAPI docs and API tests.",
+   "tech": "Django, DRF, React, aiogram 3, Mini App"
   }
  },
  {
