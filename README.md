@@ -14,11 +14,10 @@ Nginx serves `site/` on `127.0.0.1:8098`; Tailscale Funnel exposes it at `/me`.
 
 ## Edit
 
-Everything lives in `site/index.html`:
+Two views share one data file:
 
-- `CONTACT`: Telegram, email, GitHub, LinkedIn, CV link.
-- `T`: interface texts in `en` and `uk`.
-- `P`: projects (bot username, repo, badges, tags, description).
-- `J`: work experience.
+- `site/data.js`: `CONTACT` (Telegram, email, GitHub, LinkedIn, CV link), `P` (projects: bot username, repo, badges, tags, description) and `J` (work experience).
+- `site/index.html`: the modern page; its texts are in `T` (`en` and `uk`).
+- `site/book.html`: the same story as an old tome with turning pages (`/me/book.html`); its texts are in `B`, spell names in `SPELL`.
 
 Changes go live on reload (the folder is mounted read-only into the container).
